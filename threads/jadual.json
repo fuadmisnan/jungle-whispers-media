@@ -1,0 +1,722 @@
+[
+ {
+  "slot": 1,
+  "tarikh": "2026-12-23",
+  "jam": "08:30",
+  "produk": 8,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 2,
+  "tarikh": "2026-12-23",
+  "jam": "12:30",
+  "produk": 3,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 3,
+  "tarikh": "2026-12-23",
+  "jam": "17:30",
+  "produk": 30,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 4,
+  "tarikh": "2026-12-24",
+  "jam": "08:30",
+  "produk": 11,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 5,
+  "tarikh": "2026-12-24",
+  "jam": "12:30",
+  "produk": 2,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 6,
+  "tarikh": "2026-12-24",
+  "jam": "17:30",
+  "produk": 4,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 7,
+  "tarikh": "2026-12-25",
+  "jam": "08:30",
+  "produk": 20,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 8,
+  "tarikh": "2026-12-25",
+  "jam": "12:30",
+  "produk": 29,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 9,
+  "tarikh": "2026-12-25",
+  "jam": "17:30",
+  "produk": 27,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 10,
+  "tarikh": "2026-12-26",
+  "jam": "08:30",
+  "produk": 6,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 11,
+  "tarikh": "2026-12-26",
+  "jam": "12:30",
+  "produk": 12,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 12,
+  "tarikh": "2026-12-26",
+  "jam": "17:30",
+  "produk": 22,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 13,
+  "tarikh": "2026-12-27",
+  "jam": "08:30",
+  "produk": 16,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 14,
+  "tarikh": "2026-12-27",
+  "jam": "12:30",
+  "produk": 24,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 15,
+  "tarikh": "2026-12-27",
+  "jam": "17:30",
+  "produk": 9,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 16,
+  "tarikh": "2026-12-28",
+  "jam": "08:30",
+  "produk": 26,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 17,
+  "tarikh": "2026-12-28",
+  "jam": "12:30",
+  "produk": 1,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 18,
+  "tarikh": "2026-12-28",
+  "jam": "17:30",
+  "produk": 13,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 19,
+  "tarikh": "2026-12-29",
+  "jam": "08:30",
+  "produk": 5,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 20,
+  "tarikh": "2026-12-29",
+  "jam": "12:30",
+  "produk": 17,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 21,
+  "tarikh": "2026-12-29",
+  "jam": "17:30",
+  "produk": 19,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 22,
+  "tarikh": "2026-12-30",
+  "jam": "08:30",
+  "produk": 15,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 23,
+  "tarikh": "2026-12-30",
+  "jam": "12:30",
+  "produk": 23,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 24,
+  "tarikh": "2026-12-30",
+  "jam": "17:30",
+  "produk": 7,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 25,
+  "tarikh": "2026-12-31",
+  "jam": "08:30",
+  "produk": 28,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 26,
+  "tarikh": "2026-12-31",
+  "jam": "12:30",
+  "produk": 10,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 27,
+  "tarikh": "2026-12-31",
+  "jam": "17:30",
+  "produk": 18,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 28,
+  "tarikh": "2027-01-01",
+  "jam": "08:30",
+  "produk": 14,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 29,
+  "tarikh": "2027-01-01",
+  "jam": "12:30",
+  "produk": 21,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 30,
+  "tarikh": "2027-01-01",
+  "jam": "17:30",
+  "produk": 25,
+  "pusingan": 1,
+  "status": "belum"
+ },
+ {
+  "slot": 31,
+  "tarikh": "2027-01-02",
+  "jam": "08:30",
+  "produk": 30,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 32,
+  "tarikh": "2027-01-02",
+  "jam": "12:30",
+  "produk": 8,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 33,
+  "tarikh": "2027-01-02",
+  "jam": "17:30",
+  "produk": 3,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 34,
+  "tarikh": "2027-01-03",
+  "jam": "08:30",
+  "produk": 4,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 35,
+  "tarikh": "2027-01-03",
+  "jam": "12:30",
+  "produk": 11,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 36,
+  "tarikh": "2027-01-03",
+  "jam": "17:30",
+  "produk": 2,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 37,
+  "tarikh": "2027-01-04",
+  "jam": "08:30",
+  "produk": 27,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 38,
+  "tarikh": "2027-01-04",
+  "jam": "12:30",
+  "produk": 20,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 39,
+  "tarikh": "2027-01-04",
+  "jam": "17:30",
+  "produk": 29,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 40,
+  "tarikh": "2027-01-05",
+  "jam": "08:30",
+  "produk": 22,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 41,
+  "tarikh": "2027-01-05",
+  "jam": "12:30",
+  "produk": 6,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 42,
+  "tarikh": "2027-01-05",
+  "jam": "17:30",
+  "produk": 12,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 43,
+  "tarikh": "2027-01-06",
+  "jam": "08:30",
+  "produk": 9,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 44,
+  "tarikh": "2027-01-06",
+  "jam": "12:30",
+  "produk": 16,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 45,
+  "tarikh": "2027-01-06",
+  "jam": "17:30",
+  "produk": 24,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 46,
+  "tarikh": "2027-01-07",
+  "jam": "08:30",
+  "produk": 13,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 47,
+  "tarikh": "2027-01-07",
+  "jam": "12:30",
+  "produk": 26,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 48,
+  "tarikh": "2027-01-07",
+  "jam": "17:30",
+  "produk": 1,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 49,
+  "tarikh": "2027-01-08",
+  "jam": "08:30",
+  "produk": 19,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 50,
+  "tarikh": "2027-01-08",
+  "jam": "12:30",
+  "produk": 5,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 51,
+  "tarikh": "2027-01-08",
+  "jam": "17:30",
+  "produk": 17,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 52,
+  "tarikh": "2027-01-09",
+  "jam": "08:30",
+  "produk": 7,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 53,
+  "tarikh": "2027-01-09",
+  "jam": "12:30",
+  "produk": 15,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 54,
+  "tarikh": "2027-01-09",
+  "jam": "17:30",
+  "produk": 23,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 55,
+  "tarikh": "2027-01-10",
+  "jam": "08:30",
+  "produk": 18,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 56,
+  "tarikh": "2027-01-10",
+  "jam": "12:30",
+  "produk": 28,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 57,
+  "tarikh": "2027-01-10",
+  "jam": "17:30",
+  "produk": 10,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 58,
+  "tarikh": "2027-01-11",
+  "jam": "08:30",
+  "produk": 25,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 59,
+  "tarikh": "2027-01-11",
+  "jam": "12:30",
+  "produk": 14,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 60,
+  "tarikh": "2027-01-11",
+  "jam": "17:30",
+  "produk": 21,
+  "pusingan": 2,
+  "status": "belum"
+ },
+ {
+  "slot": 61,
+  "tarikh": "2027-01-12",
+  "jam": "08:30",
+  "produk": 3,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 62,
+  "tarikh": "2027-01-12",
+  "jam": "12:30",
+  "produk": 30,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 63,
+  "tarikh": "2027-01-12",
+  "jam": "17:30",
+  "produk": 8,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 64,
+  "tarikh": "2027-01-13",
+  "jam": "08:30",
+  "produk": 2,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 65,
+  "tarikh": "2027-01-13",
+  "jam": "12:30",
+  "produk": 4,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 66,
+  "tarikh": "2027-01-13",
+  "jam": "17:30",
+  "produk": 11,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 67,
+  "tarikh": "2027-01-14",
+  "jam": "08:30",
+  "produk": 29,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 68,
+  "tarikh": "2027-01-14",
+  "jam": "12:30",
+  "produk": 27,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 69,
+  "tarikh": "2027-01-14",
+  "jam": "17:30",
+  "produk": 20,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 70,
+  "tarikh": "2027-01-15",
+  "jam": "08:30",
+  "produk": 12,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 71,
+  "tarikh": "2027-01-15",
+  "jam": "12:30",
+  "produk": 22,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 72,
+  "tarikh": "2027-01-15",
+  "jam": "17:30",
+  "produk": 6,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 73,
+  "tarikh": "2027-01-16",
+  "jam": "08:30",
+  "produk": 24,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 74,
+  "tarikh": "2027-01-16",
+  "jam": "12:30",
+  "produk": 9,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 75,
+  "tarikh": "2027-01-16",
+  "jam": "17:30",
+  "produk": 16,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 76,
+  "tarikh": "2027-01-17",
+  "jam": "08:30",
+  "produk": 1,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 77,
+  "tarikh": "2027-01-17",
+  "jam": "12:30",
+  "produk": 13,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 78,
+  "tarikh": "2027-01-17",
+  "jam": "17:30",
+  "produk": 26,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 79,
+  "tarikh": "2027-01-18",
+  "jam": "08:30",
+  "produk": 17,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 80,
+  "tarikh": "2027-01-18",
+  "jam": "12:30",
+  "produk": 19,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 81,
+  "tarikh": "2027-01-18",
+  "jam": "17:30",
+  "produk": 5,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 82,
+  "tarikh": "2027-01-19",
+  "jam": "08:30",
+  "produk": 23,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 83,
+  "tarikh": "2027-01-19",
+  "jam": "12:30",
+  "produk": 7,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 84,
+  "tarikh": "2027-01-19",
+  "jam": "17:30",
+  "produk": 15,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 85,
+  "tarikh": "2027-01-20",
+  "jam": "08:30",
+  "produk": 10,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 86,
+  "tarikh": "2027-01-20",
+  "jam": "12:30",
+  "produk": 18,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 87,
+  "tarikh": "2027-01-20",
+  "jam": "17:30",
+  "produk": 28,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 88,
+  "tarikh": "2027-01-21",
+  "jam": "08:30",
+  "produk": 21,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 89,
+  "tarikh": "2027-01-21",
+  "jam": "12:30",
+  "produk": 25,
+  "pusingan": 3,
+  "status": "belum"
+ },
+ {
+  "slot": 90,
+  "tarikh": "2027-01-21",
+  "jam": "17:30",
+  "produk": 14,
+  "pusingan": 3,
+  "status": "belum"
+ }
+]
