@@ -29,5 +29,37 @@
   "Soalan akhir mudah dijawab, gaya 'Team A atau team B?'",
   "Caption barang ikut pengguna; pendekkan sendiri kalau lebih had"
  ],
- "mula_jana_atau_jadual": "Hanya selepas pengguna siap senaraikan produk dan beri arahan mula"
+ "mula_jana_atau_jadual": "Hanya selepas pengguna siap senaraikan produk dan beri arahan mula",
+ "panduan_hook": {
+  "formula": "Baris 1 = benda pelik yang spesifik; tengah = konflik; baris akhir kepala = tergantung sebelum jawapan 👇",
+  "peraturan": [
+   "Hook mesti dibayar dalam sambungan",
+   "Gaya babak cerita, bukan minta nasihat sebenar",
+   "Gilir jenis hook dan jenis penutup; jangan cerai setiap hari"
+  ],
+  "bank": {
+   "nekad": [
+    "Kalau dia buat sekali lagi, aku keluar dari rumah ni. Semalam, dia buat.",
+    "Aku dah give up. Beg baju dah siap dalam bonet kereta, dia je belum tahu.",
+    "Malam ni malam terakhir aku masak untuk dia."
+   ],
+   "cerai": [
+    "Aku minta cerai masa dia tengah makan. Dia letak sudu, dan cakap satu benda yang aku tak sangka.",
+    "Borang cerai dah aku isi. Tinggal tandatangan. Lepas tu anak aku masuk bilik.",
+    "Semua orang suruh aku bertahan. Tak seorang pun tanya apa yang aku tahan."
+   ],
+   "curiga": [
+    "Dia tukar password telefon. Aku cuba tarikh lahir aku. Salah. Aku cuba satu tarikh lain, terus buka.",
+    "Suami aku bayar sewa dua rumah. Kami cuma duduk satu."
+   ],
+   "mentua_duit": [
+    "\"Kau tu menantu je.\" Mak mentua cakap depan semua orang. Suami aku diam.",
+    "Gaji aku RM4,200. Hari ketiga, tinggal RM60. Bukan aku yang guna."
+   ],
+   "pendapat": [
+    "Korang, kalau suami pilih mak dia depan anak-anak, korang masih balik rumah tu?",
+    "Salah ke aku kalau aku dah tak menangis bila dia tak balik?"
+   ]
+  }
+ }
 }
