@@ -1,0 +1,722 @@
+[
+ {
+  "slot": 1,
+  "tarikh": "2026-12-23",
+  "jam": "08:30",
+  "hook": "Setiap kali aku pergi kerja, mak mentua masuk bilik aku dan kunci pintu.",
+  "barang": "Spray kalis air tutup bocor 300ml",
+  "id": 479861264
+ },
+ {
+  "slot": 2,
+  "tarikh": "2026-12-23",
+  "jam": "12:30",
+  "hook": "Anak aku umur 8 tahun minta dua bekal setiap hari. Satu untuk dia. Satu lagi dia tak nak bagitahu.",
+  "barang": "Beg sekolah Pumpkin Bear Ace Series",
+  "id": 479862923
+ },
+ {
+  "slot": 3,
+  "tarikh": "2026-12-23",
+  "jam": "17:30",
+  "hook": "Empat tahun aku jaga anak tiri aku. Dia tak pernah panggil aku ibu. Sekali pun tak.",
+  "barang": "Set Kurung Raya Clover Kids",
+  "id": 479863049
+ },
+ {
+  "slot": 4,
+  "tarikh": "2026-12-24",
+  "jam": "08:30",
+  "hook": "Adik ipar aku minta tumpang tidur tiga malam. Hari ni masuk malam ke-41.",
+  "barang": "Seluar Barrel JDEN unisex",
+  "id": 479863204
+ },
+ {
+  "slot": 5,
+  "tarikh": "2026-12-24",
+  "jam": "12:30",
+  "hook": "Suami aku bayar sewa dua rumah. Kami cuma duduk satu.",
+  "barang": "Kebaya Nyonya Putri Aurelia (Rona Jingga)",
+  "id": 479863308
+ },
+ {
+  "slot": 6,
+  "tarikh": "2026-12-24",
+  "jam": "17:30",
+  "hook": "Gaji aku RM4,200. Hari ketiga, tinggal RM60. Bukan aku yang guna.",
+  "barang": "Kotak simpanan lipat",
+  "id": 479863399
+ },
+ {
+  "slot": 7,
+  "tarikh": "2026-12-25",
+  "jam": "08:30",
+  "hook": "Dia tukar password telefon. Aku cuba tarikh lahir aku. Salah.",
+  "barang": "Kebaya moden sulaman manik",
+  "id": 479863503
+ },
+ {
+  "slot": 8,
+  "tarikh": "2026-12-25",
+  "jam": "12:30",
+  "hook": "Suami aku buang sampah setiap malam pukul 11. Tong tu depan pagar je. Dia ambil masa 40 minit.",
+  "barang": "Tong sampah INHO 42/50L",
+  "id": 479864929
+ },
+ {
+  "slot": 9,
+  "tarikh": "2026-12-25",
+  "jam": "17:30",
+  "hook": "Malam ni malam terakhir aku masak untuk dia.",
+  "barang": "Beg sekolah Unicorn Rainbow 40cm",
+  "id": 479865032
+ },
+ {
+  "slot": 10,
+  "tarikh": "2026-12-26",
+  "jam": "08:30",
+  "hook": "Mak mentua aku simpan sampah aku. Dalam almari baju dia.",
+  "barang": "Plastik sampah tali tarik 200 keping",
+  "id": 479865128
+ },
+ {
+  "slot": 11,
+  "tarikh": "2026-12-26",
+  "jam": "12:30",
+  "hook": "Isteri aku pegang cardigan tu lama. Lepas tu dia letak balik, dan cakap, \"Tak cantik pun.\"",
+  "barang": "Cardigan knit butang emas",
+  "id": 479865223
+ },
+ {
+  "slot": 12,
+  "tarikh": "2026-12-26",
+  "jam": "17:30",
+  "hook": "Adik aku cetak 800 keping kad kahwin. Semua saudara mengamuk bila baca.",
+  "barang": "Kebarung lace full lining S-5XL",
+  "id": 479867403
+ },
+ {
+  "slot": 13,
+  "tarikh": "2026-12-27",
+  "jam": "08:30",
+  "hook": "\"Terima kasih puan, sebab balas mesej saya setiap malam.\"",
+  "barang": "Beg galas quilted laptop 15.6 inci",
+  "id": 479867523
+ },
+ {
+  "slot": 14,
+  "tarikh": "2026-12-27",
+  "jam": "12:30",
+  "hook": "\"Kau makan di dapur je. Depan tu untuk tetamu.\"",
+  "barang": "Kebaya Nonaria Champagne",
+  "id": 479867627
+ },
+ {
+  "slot": 15,
+  "tarikh": "2026-12-27",
+  "jam": "17:30",
+  "hook": "Mak dengan ayah aku tidur bilik asing dah sebelas tahun. Kami adik-beradik tak berani tanya.",
+  "barang": "Botol Montigo Retro Reel 200ml",
+  "id": 479867739
+ },
+ {
+  "slot": 16,
+  "tarikh": "2026-12-28",
+  "jam": "08:30",
+  "hook": "Malam sebelum nikah, aku nampak kakak ipar aku koyakkan baju nikah aku.",
+  "barang": "Kebaya Nyonya Nude + kain batik",
+  "id": 479867854
+ },
+ {
+  "slot": 17,
+  "tarikh": "2026-12-28",
+  "jam": "12:30",
+  "hook": "Baju kerja suami aku bau bedak bayi. Anak kami dah umur sembilan tahun.",
+  "barang": "Diffuser kayu Cube Flower Reed",
+  "id": 479867965
+ },
+ {
+  "slot": 18,
+  "tarikh": "2026-12-28",
+  "jam": "17:30",
+  "hook": "Suami aku kata, \"Awak duduk rumah je, apa yang penat sangat?\"",
+  "barang": "Seluar straight cut pinggang tinggi",
+  "id": 479868079
+ },
+ {
+  "slot": 19,
+  "tarikh": "2026-12-29",
+  "jam": "08:30",
+  "hook": "Mak mentua aku tolak tangan aku kuat-kuat. Sebab aku nak lap dinding.",
+  "barang": "Magic Sponge 2.0 Dr.WOW",
+  "id": 479868180
+ },
+ {
+  "slot": 20,
+  "tarikh": "2026-12-29",
+  "jam": "12:30",
+  "hook": "Suami aku hadiahkan aku beg tangan. Dalam poket dia ada resit. Dua beg.",
+  "barang": "Beg tangan PU leather free keychain",
+  "id": 479870255
+ },
+ {
+  "slot": 21,
+  "tarikh": "2026-12-29",
+  "jam": "17:30",
+  "hook": "Mak mentua aku tersalah hantar voice note ke group keluarga. Pasal aku.",
+  "barang": "Kebaya labuh corak bunga",
+  "id": 479870347
+ },
+ {
+  "slot": 22,
+  "tarikh": "2026-12-30",
+  "jam": "08:30",
+  "hook": "Suami aku PJJ dua tahun. Malam tu dia video call, dan aku perasan langsir belakang dia.",
+  "barang": "Baju tidur satin lengan panjang L-6XL",
+  "id": 479870464
+ },
+ {
+  "slot": 23,
+  "tarikh": "2026-12-30",
+  "jam": "12:30",
+  "hook": "Depan semua tetamu, mak mentua kenalkan aku. \"Ni orang gaji kami.\"",
+  "barang": "Kebaya moden Kuntom Teal Blue",
+  "id": 479870592
+ },
+ {
+  "slot": 24,
+  "tarikh": "2026-12-30",
+  "jam": "17:30",
+  "hook": "Isteri aku letak bantal peluk tengah-tengah katil. Dah dua bulan.",
+  "barang": "Bantal memory foam Masper P1",
+  "id": 479870692
+ },
+ {
+  "slot": 25,
+  "tarikh": "2026-12-31",
+  "jam": "08:30",
+  "hook": "Dalam telefon aku, nama bekas suami aku ialah \"Jangan Angkat\".",
+  "barang": "WITA Kebaya Labuh Sage Green",
+  "id": 479870805
+ },
+ {
+  "slot": 26,
+  "tarikh": "2026-12-31",
+  "jam": "12:30",
+  "hook": "Ayah aku kata dia dah pencen dan duduk rumah. Pagi tu aku jumpa dia di tempat kerja baru aku.",
+  "barang": "Tumbler TYESO Roam Dual Sip",
+  "id": 479873117
+ },
+ {
+  "slot": 27,
+  "tarikh": "2026-12-31",
+  "jam": "17:30",
+  "hook": "Lipstik aku makin pendek. Aku dah dua bulan tak pakai lipstik.",
+  "barang": "Makeup bag dua bukaan kalis air",
+  "id": 479873264
+ },
+ {
+  "slot": 28,
+  "tarikh": "2027-01-01",
+  "jam": "08:30",
+  "hook": "Bilik arwah ayah aku berbau minyak wangi dia. Ayah dah setahun tak ada.",
+  "barang": "Reed diffuser 200ml (24 bau)",
+  "id": 479873407
+ },
+ {
+  "slot": 29,
+  "tarikh": "2027-01-01",
+  "jam": "12:30",
+  "hook": "Aku order makanan pukul 10 malam. Yang hantar tu bekas suami aku.",
+  "barang": "Jaket denim oversized",
+  "id": 479873560
+ },
+ {
+  "slot": 30,
+  "tarikh": "2027-01-01",
+  "jam": "17:30",
+  "hook": "Hari ketujuh suami aku meninggal, seorang perempuan datang pegang tangan budak lelaki.",
+  "barang": "Kebarung Lestari hitam organza",
+  "id": 479873703
+ },
+ {
+  "slot": 31,
+  "tarikh": "2027-01-02",
+  "jam": "08:30",
+  "hook": "\"Ibu, tahun ni saya nak pakai baju raya lama. Saya suka yang ini.\"",
+  "barang": "Set Kurung Raya Clover Kids",
+  "id": 479873863
+ },
+ {
+  "slot": 32,
+  "tarikh": "2027-01-02",
+  "jam": "12:30",
+  "hook": "Ada satu bilik dalam rumah kami yang aku tak pernah masuk. Dah tiga tahun.",
+  "barang": "Spray kalis air tutup bocor 300ml",
+  "id": 479875609
+ },
+ {
+  "slot": 33,
+  "tarikh": "2027-01-02",
+  "jam": "17:30",
+  "hook": "Anak aku interview lelaki yang nak kahwin dengan aku. Dia bawa buku nota.",
+  "barang": "Beg sekolah Pumpkin Bear Ace Series",
+  "id": 479875760
+ },
+ {
+  "slot": 34,
+  "tarikh": "2027-01-03",
+  "jam": "08:30",
+  "hook": "Hari kami pindah rumah, aku jumpa gambar kahwin suami aku. Pengantin perempuan tu bukan aku.",
+  "barang": "Kotak simpanan lipat",
+  "id": 479875886
+ },
+ {
+  "slot": 35,
+  "tarikh": "2027-01-03",
+  "jam": "12:30",
+  "hook": "Ayah aku umur 67. Tiba-tiba dia beli seluar baru, sikat rambut, dan keluar setiap petang.",
+  "barang": "Seluar Barrel JDEN unisex",
+  "id": 479877519
+ },
+ {
+  "slot": 36,
+  "tarikh": "2027-01-03",
+  "jam": "17:30",
+  "hook": "\"Aku nak ambil balik anak aku.\"",
+  "barang": "Kebaya Nyonya Putri Aurelia (Rona Jingga)",
+  "id": 479877626
+ },
+ {
+  "slot": 37,
+  "tarikh": "2027-01-04",
+  "jam": "08:30",
+  "hook": "Anak aku umur tujuh dah siap kemas dua beg. Satu merah jambu, satu biru.",
+  "barang": "Beg sekolah Unicorn Rainbow 40cm",
+  "id": 479877749
+ },
+ {
+  "slot": 38,
+  "tarikh": "2027-01-04",
+  "jam": "12:30",
+  "hook": "Suami aku kata dia outstation. Aku jumpa dia di dewan hotel, tengah bersanding.",
+  "barang": "Kebaya moden sulaman manik",
+  "id": 479877882
+ },
+ {
+  "slot": 39,
+  "tarikh": "2027-01-04",
+  "jam": "17:30",
+  "hook": "Setiap malam aku belikan isteri aku makanan. Setiap malam dia buang.",
+  "barang": "Tong sampah INHO 42/50L",
+  "id": 479877979
+ },
+ {
+  "slot": 40,
+  "tarikh": "2027-01-05",
+  "jam": "08:30",
+  "hook": "\"Kalau anak ni perempuan lagi, aku kahwin lain.\"",
+  "barang": "Kebarung lace full lining S-5XL",
+  "id": 479878121
+ },
+ {
+  "slot": 41,
+  "tarikh": "2027-01-05",
+  "jam": "12:30",
+  "hook": "Setiap pagi ada orang ambil sampah rumah aku. Bukan lori sampah.",
+  "barang": "Plastik sampah tali tarik 200 keping",
+  "id": 479879703
+ },
+ {
+  "slot": 42,
+  "tarikh": "2027-01-05",
+  "jam": "17:30",
+  "hook": "Aku terjaga di hospital, ada jaket lelaki atas bahu aku. Aku kenal bau tu.",
+  "barang": "Cardigan knit butang emas",
+  "id": 479879830
+ },
+ {
+  "slot": 43,
+  "tarikh": "2027-01-06",
+  "jam": "08:30",
+  "hook": "Ayah aku tunggu cucu dia di tadika setiap pagi. Cucu dia dah darjah empat.",
+  "barang": "Botol Montigo Retro Reel 200ml",
+  "id": 479879961
+ },
+ {
+  "slot": 44,
+  "tarikh": "2027-01-06",
+  "jam": "12:30",
+  "hook": "Aku keluar dari rumah dengan beg besar. Suami aku tak perasan sampai hari ketiga.",
+  "barang": "Beg galas quilted laptop 15.6 inci",
+  "id": 479880078
+ },
+ {
+  "slot": 45,
+  "tarikh": "2027-01-06",
+  "jam": "17:30",
+  "hook": "Satu keluarga pakai baju raya warna krim. Aku seorang je warna hijau.",
+  "barang": "Kebaya Nonaria Champagne",
+  "id": 479880181
+ },
+ {
+  "slot": 46,
+  "tarikh": "2027-01-07",
+  "jam": "08:30",
+  "hook": "Dalam bonet kereta suami aku ada beg baju, bantal dan selimut. Kemas berlipat.",
+  "barang": "Seluar straight cut pinggang tinggi",
+  "id": 479880287
+ },
+ {
+  "slot": 47,
+  "tarikh": "2027-01-07",
+  "jam": "12:30",
+  "hook": "Aku jumpa baju nikah mak aku di gerai bundle. Harga dia RM12.",
+  "barang": "Kebaya Nyonya Nude + kain batik",
+  "id": 479882599
+ },
+ {
+  "slot": 48,
+  "tarikh": "2027-01-07",
+  "jam": "17:30",
+  "hook": "Aku balik pukul 11 malam. Ada kek, dua pinggan nasi, dan suami aku menekup muka.",
+  "barang": "Diffuser kayu Cube Flower Reed",
+  "id": 479882730
+ },
+ {
+  "slot": 49,
+  "tarikh": "2027-01-08",
+  "jam": "08:30",
+  "hook": "Masa aku cuba baju nikah, ada seorang makcik menangis di luar kedai jahit.",
+  "barang": "Kebaya labuh corak bunga",
+  "id": 479882848
+ },
+ {
+  "slot": 50,
+  "tarikh": "2027-01-08",
+  "jam": "12:30",
+  "hook": "Suami aku sorok satu tin di belakang paip sinki. Dia ingat aku takkan jumpa.",
+  "barang": "Magic Sponge 2.0 Dr.WOW",
+  "id": 479882961
+ },
+ {
+  "slot": 51,
+  "tarikh": "2027-01-08",
+  "jam": "17:30",
+  "hook": "Aku bayarkan makan tengah hari suami aku dengan perempuan lain. RM74.50.",
+  "barang": "Beg tangan PU leather free keychain",
+  "id": 479883075
+ },
+ {
+  "slot": 52,
+  "tarikh": "2027-01-09",
+  "jam": "08:30",
+  "hook": "Bawah bantal anak bujang aku ada berpuluh kertas kecil. Semua tulisan tangan aku.",
+  "barang": "Bantal memory foam Masper P1",
+  "id": 479885210
+ },
+ {
+  "slot": 53,
+  "tarikh": "2027-01-09",
+  "jam": "12:30",
+  "hook": "Setiap malam pukul 3, suami aku bercakap dengan telefon. Tapi tak ada suara.",
+  "barang": "Baju tidur satin lengan panjang L-6XL",
+  "id": 479885333
+ },
+ {
+  "slot": 54,
+  "tarikh": "2027-01-09",
+  "jam": "17:30",
+  "hook": "Perempuan tu pakai kebaya yang sama dengan aku. Suami aku yang beli dua-dua.",
+  "barang": "Kebaya moden Kuntom Teal Blue",
+  "id": 479885473
+ },
+ {
+  "slot": 55,
+  "tarikh": "2027-01-10",
+  "jam": "08:30",
+  "hook": "Ayah aku pemandu lori. Hari konvo, dia yang solekkan muka aku.",
+  "barang": "Makeup bag dua bukaan kalis air",
+  "id": 479885605
+ },
+ {
+  "slot": 56,
+  "tarikh": "2027-01-10",
+  "jam": "12:30",
+  "hook": "Rombongan meminang sampai depan rumah aku. Masalahnya, anak aku tak ada siapa nak pinang.",
+  "barang": "WITA Kebaya Labuh Sage Green",
+  "id": 479885704
+ },
+ {
+  "slot": 57,
+  "tarikh": "2027-01-10",
+  "jam": "17:30",
+  "hook": "Anak aku umur 10 tahun jual air di padang. Aku tahu dari jiran, bukan dari dia.",
+  "barang": "Tumbler TYESO Roam Dual Sip",
+  "id": 479885824
+ },
+ {
+  "slot": 58,
+  "tarikh": "2027-01-11",
+  "jam": "08:30",
+  "hook": "Arwah mak mentua bagi rumah dia pada aku. Bukan pada tiga anak kandung dia.",
+  "barang": "Kebarung Lestari hitam organza",
+  "id": 479888237
+ },
+ {
+  "slot": 59,
+  "tarikh": "2027-01-11",
+  "jam": "12:30",
+  "hook": "Suami aku yang suapkan mak aku setiap hari. Abang-abang aku datang bawa bakul buah.",
+  "barang": "Reed diffuser 200ml (24 bau)",
+  "id": 479888399
+ },
+ {
+  "slot": 60,
+  "tarikh": "2027-01-11",
+  "jam": "17:30",
+  "hook": "Dalam poket jaket lama suami aku ada gambar seorang perempuan.",
+  "barang": "Jaket denim oversized",
+  "id": 479888544
+ },
+ {
+  "slot": 61,
+  "tarikh": "2027-01-12",
+  "jam": "08:30",
+  "hook": "Anak aku balik sekolah bawa buku dalam plastik. Beg baru dia hilang.",
+  "barang": "Beg sekolah Pumpkin Bear Ace Series",
+  "id": 479888683
+ },
+ {
+  "slot": 62,
+  "tarikh": "2027-01-12",
+  "jam": "12:30",
+  "hook": "Aku mekanik. Malam-malam aku menjahit baju kurung untuk anak perempuan aku.",
+  "barang": "Set Kurung Raya Clover Kids",
+  "id": 479888838
+ },
+ {
+  "slot": 63,
+  "tarikh": "2027-01-12",
+  "jam": "17:30",
+  "hook": "Bumbung bocor tepat atas katil mak. Mak ada lima anak lelaki.",
+  "barang": "Spray kalis air tutup bocor 300ml",
+  "id": 479888999
+ },
+ {
+  "slot": 64,
+  "tarikh": "2027-01-13",
+  "jam": "08:30",
+  "hook": "Mak aku sampai depan rumah aku masa rumah terbuka. Lepas tu dia patah balik.",
+  "barang": "Kebaya Nyonya Putri Aurelia (Rona Jingga)",
+  "id": 479891412
+ },
+ {
+  "slot": 65,
+  "tarikh": "2027-01-13",
+  "jam": "12:30",
+  "hook": "Mak simpan satu kotak untuk setiap anak. Kotak abang-abang aku penuh. Kotak aku kosong.",
+  "barang": "Kotak simpanan lipat",
+  "id": 479891541
+ },
+ {
+  "slot": 66,
+  "tarikh": "2027-01-13",
+  "jam": "17:30",
+  "hook": "Jiran gelakkan suami aku sebab dia jaga anak dan sidai kain. Aku yang pergi kerja.",
+  "barang": "Seluar Barrel JDEN unisex",
+  "id": 479891679
+ },
+ {
+  "slot": 67,
+  "tarikh": "2027-01-14",
+  "jam": "08:30",
+  "hook": "Bekal yang aku masak untuk suami aku, aku jumpa dalam tong sampah. Tak bersentuh.",
+  "barang": "Tong sampah INHO 42/50L",
+  "id": 479904652
+ },
+ {
+  "slot": 68,
+  "tarikh": "2027-01-14",
+  "jam": "12:30",
+  "hook": "Suami baru aku badan besar, berjanggut. Setiap hari dia galas beg pink kecil depan sekolah.",
+  "barang": "Beg sekolah Unicorn Rainbow 40cm",
+  "id": 479891979
+ },
+ {
+  "slot": 69,
+  "tarikh": "2027-01-14",
+  "jam": "17:30",
+  "hook": "Suami aku kenalkan aku pada bos dia sebagai \"kawan\". Kami dah kahwin 11 tahun.",
+  "barang": "Kebaya moden sulaman manik",
+  "id": 479892130
+ },
+ {
+  "slot": 70,
+  "tarikh": "2027-01-15",
+  "jam": "08:30",
+  "hook": "Setiap Jumaat aku minum kopi dengan bekas isteri suami aku. Suami aku tak tahu.",
+  "barang": "Cardigan knit butang emas",
+  "id": 479894731
+ },
+ {
+  "slot": 71,
+  "tarikh": "2027-01-15",
+  "jam": "12:30",
+  "hook": "Pengantin lelaki tak datang. Jadi ayah aku yang duduk sebelah aku atas pelamin.",
+  "barang": "Kebarung lace full lining S-5XL",
+  "id": 479894851
+ },
+ {
+  "slot": 72,
+  "tarikh": "2027-01-15",
+  "jam": "17:30",
+  "hook": "Suami aku balik kerja, semua baju dia dah dalam plastik sampah. Enam beg, aku ikat kemas.",
+  "barang": "Plastik sampah tali tarik 200 keping",
+  "id": 479894950
+ },
+ {
+  "slot": 73,
+  "tarikh": "2027-01-16",
+  "jam": "08:30",
+  "hook": "Mak ayah jiran aku pakai baju raya empat hari berturut-turut. Baju yang sama.",
+  "barang": "Kebaya Nonaria Champagne",
+  "id": 479895312
+ },
+ {
+  "slot": 74,
+  "tarikh": "2027-01-16",
+  "jam": "12:30",
+  "hook": "Setiap malam ada sebotol air suam tunggu aku di depan pintu. Bukan isteri aku yang letak.",
+  "barang": "Botol Montigo Retro Reel 200ml",
+  "id": 479895452
+ },
+ {
+  "slot": 75,
+  "tarikh": "2027-01-16",
+  "jam": "17:30",
+  "hook": "Mak aku sekelas dengan aku di universiti. Aku buat-buat tak kenal dia.",
+  "barang": "Beg galas quilted laptop 15.6 inci",
+  "id": 479895589
+ },
+ {
+  "slot": 76,
+  "tarikh": "2027-01-17",
+  "jam": "08:30",
+  "hook": "Suami aku tak nampak dua tahun dah. Semalam dia betulkan tudung aku yang senget.",
+  "barang": "Diffuser kayu Cube Flower Reed",
+  "id": 479897573
+ },
+ {
+  "slot": 77,
+  "tarikh": "2027-01-17",
+  "jam": "12:30",
+  "hook": "Umur aku 50, aku pergi interview kerja. Penemuduga tu tiba-tiba bangun.",
+  "barang": "Seluar straight cut pinggang tinggi",
+  "id": 479897737
+ },
+ {
+  "slot": 78,
+  "tarikh": "2027-01-17",
+  "jam": "17:30",
+  "hook": "Mak aku umur 63 nak kahwin. Kami tiga beradik bantah habis-habisan.",
+  "barang": "Kebaya Nyonya Nude + kain batik",
+  "id": 479900068
+ },
+ {
+  "slot": 79,
+  "tarikh": "2027-01-18",
+  "jam": "08:30",
+  "hook": "Ada beg tangan perempuan dalam kereta suami aku. Bukan beg aku.",
+  "barang": "Beg tangan PU leather free keychain",
+  "id": 479897886
+ },
+ {
+  "slot": 80,
+  "tarikh": "2027-01-18",
+  "jam": "12:30",
+  "hook": "Aku tak dibenarkan naik pelamin adik aku sendiri. Sebab aku janda.",
+  "barang": "Kebaya labuh corak bunga",
+  "id": 479900252
+ },
+ {
+  "slot": 81,
+  "tarikh": "2027-01-18",
+  "jam": "17:30",
+  "hook": "Aku nak padam garisan pensel di dinding rumah baru aku. Seorang makcik menjerit dari pintu.",
+  "barang": "Magic Sponge 2.0 Dr.WOW",
+  "id": 479904810
+ },
+ {
+  "slot": 82,
+  "tarikh": "2027-01-19",
+  "jam": "08:30",
+  "hook": "Bakal besan aku, perempuan yang buang bekal aku ke longkang masa darjah lima.",
+  "barang": "Kebaya moden Kuntom Teal Blue",
+  "id": 479900416
+ },
+ {
+  "slot": 83,
+  "tarikh": "2027-01-19",
+  "jam": "12:30",
+  "hook": "Cikgu telefon. \"Puan, anak puan tidur dalam kelas setiap hari. Tiga minggu dah.\"",
+  "barang": "Bantal memory foam Masper P1",
+  "id": 479900571
+ },
+ {
+  "slot": 84,
+  "tarikh": "2027-01-19",
+  "jam": "17:30",
+  "hook": "Pukul 2 pagi, aku tertangkap makan maggi dengan mak mentua aku.",
+  "barang": "Baju tidur satin lengan panjang L-6XL",
+  "id": 479900729
+ },
+ {
+  "slot": 85,
+  "tarikh": "2027-01-20",
+  "jam": "08:30",
+  "hook": "Tiga minggu aku dengan suami tak bercakap. Tapi tumbler aku penuh setiap pagi.",
+  "barang": "Tumbler TYESO Roam Dual Sip",
+  "id": 479901414
+ },
+ {
+  "slot": 86,
+  "tarikh": "2027-01-20",
+  "jam": "12:30",
+  "hook": "Aku solekkan pengantin perempuan. Pengantin lelaki dia, bekas suami aku.",
+  "barang": "Makeup bag dua bukaan kalis air",
+  "id": 479903112
+ },
+ {
+  "slot": 87,
+  "tarikh": "2027-01-20",
+  "jam": "17:30",
+  "hook": "Kakak ipar suruh aku dan anak aku duduk di dapur masa kenduri. \"Nanti tetamu tak selesa.\"",
+  "barang": "WITA Kebaya Labuh Sage Green",
+  "id": 479903258
+ },
+ {
+  "slot": 88,
+  "tarikh": "2027-01-21",
+  "jam": "08:30",
+  "hook": "Setiap Jumaat malam, ayah tunggu aku di stesen bas. Aku dah tiga tahun tak balik.",
+  "barang": "Jaket denim oversized",
+  "id": 479903385
+ },
+ {
+  "slot": 89,
+  "tarikh": "2027-01-21",
+  "jam": "12:30",
+  "hook": "Hari pengebumian suami aku, ada perempuan menangis lebih kuat dari aku.",
+  "barang": "Kebarung Lestari hitam organza",
+  "id": 479903572
+ },
+ {
+  "slot": 90,
+  "tarikh": "2027-01-21",
+  "jam": "17:30",
+  "hook": "Setiap pagi atuk mengurat nenek. Nenek tak kenal dia. Mereka dah kahwin 51 tahun.",
+  "barang": "Reed diffuser 200ml (24 bau)",
+  "id": 479903715
+ }
+]

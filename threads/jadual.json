@@ -5,7 +5,7 @@
   "jam": "08:30",
   "produk": 8,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 2,
@@ -13,7 +13,7 @@
   "jam": "12:30",
   "produk": 3,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 3,
@@ -21,7 +21,7 @@
   "jam": "17:30",
   "produk": 30,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 4,
@@ -29,7 +29,7 @@
   "jam": "08:30",
   "produk": 11,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 5,
@@ -37,7 +37,7 @@
   "jam": "12:30",
   "produk": 2,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 6,
@@ -45,7 +45,7 @@
   "jam": "17:30",
   "produk": 4,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 7,
@@ -53,7 +53,7 @@
   "jam": "08:30",
   "produk": 20,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 8,
@@ -61,7 +61,7 @@
   "jam": "12:30",
   "produk": 29,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 9,
@@ -69,7 +69,7 @@
   "jam": "17:30",
   "produk": 27,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 10,
@@ -77,7 +77,7 @@
   "jam": "08:30",
   "produk": 6,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 11,
@@ -85,7 +85,7 @@
   "jam": "12:30",
   "produk": 12,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 12,
@@ -93,7 +93,7 @@
   "jam": "17:30",
   "produk": 22,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 13,
@@ -101,7 +101,7 @@
   "jam": "08:30",
   "produk": 16,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 14,
@@ -109,7 +109,7 @@
   "jam": "12:30",
   "produk": 24,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 15,
@@ -117,7 +117,7 @@
   "jam": "17:30",
   "produk": 9,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 16,
@@ -125,7 +125,7 @@
   "jam": "08:30",
   "produk": 26,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 17,
@@ -133,7 +133,7 @@
   "jam": "12:30",
   "produk": 1,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 18,
@@ -141,7 +141,7 @@
   "jam": "17:30",
   "produk": 13,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 19,
@@ -149,7 +149,7 @@
   "jam": "08:30",
   "produk": 5,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 20,
@@ -157,7 +157,7 @@
   "jam": "12:30",
   "produk": 17,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 21,
@@ -165,7 +165,7 @@
   "jam": "17:30",
   "produk": 19,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 22,
@@ -173,7 +173,7 @@
   "jam": "08:30",
   "produk": 15,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 23,
@@ -181,7 +181,7 @@
   "jam": "12:30",
   "produk": 23,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 24,
@@ -189,7 +189,7 @@
   "jam": "17:30",
   "produk": 7,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 25,
@@ -197,7 +197,7 @@
   "jam": "08:30",
   "produk": 28,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 26,
@@ -205,7 +205,7 @@
   "jam": "12:30",
   "produk": 10,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 27,
@@ -213,7 +213,7 @@
   "jam": "17:30",
   "produk": 18,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 28,
@@ -221,7 +221,7 @@
   "jam": "08:30",
   "produk": 14,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 29,
@@ -229,7 +229,7 @@
   "jam": "12:30",
   "produk": 21,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 30,
@@ -237,7 +237,7 @@
   "jam": "17:30",
   "produk": 25,
   "pusingan": 1,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 31,
@@ -245,7 +245,7 @@
   "jam": "08:30",
   "produk": 30,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 32,
@@ -253,7 +253,7 @@
   "jam": "12:30",
   "produk": 8,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 33,
@@ -261,7 +261,7 @@
   "jam": "17:30",
   "produk": 3,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 34,
@@ -269,7 +269,7 @@
   "jam": "08:30",
   "produk": 4,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 35,
@@ -277,7 +277,7 @@
   "jam": "12:30",
   "produk": 11,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 36,
@@ -285,7 +285,7 @@
   "jam": "17:30",
   "produk": 2,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 37,
@@ -293,7 +293,7 @@
   "jam": "08:30",
   "produk": 27,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 38,
@@ -301,7 +301,7 @@
   "jam": "12:30",
   "produk": 20,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 39,
@@ -309,7 +309,7 @@
   "jam": "17:30",
   "produk": 29,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 40,
@@ -317,7 +317,7 @@
   "jam": "08:30",
   "produk": 22,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 41,
@@ -325,7 +325,7 @@
   "jam": "12:30",
   "produk": 6,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 42,
@@ -333,7 +333,7 @@
   "jam": "17:30",
   "produk": 12,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 43,
@@ -341,7 +341,7 @@
   "jam": "08:30",
   "produk": 9,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 44,
@@ -349,7 +349,7 @@
   "jam": "12:30",
   "produk": 16,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 45,
@@ -357,7 +357,7 @@
   "jam": "17:30",
   "produk": 24,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 46,
@@ -365,7 +365,7 @@
   "jam": "08:30",
   "produk": 13,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 47,
@@ -373,7 +373,7 @@
   "jam": "12:30",
   "produk": 26,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 48,
@@ -381,7 +381,7 @@
   "jam": "17:30",
   "produk": 1,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 49,
@@ -389,7 +389,7 @@
   "jam": "08:30",
   "produk": 19,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 50,
@@ -397,7 +397,7 @@
   "jam": "12:30",
   "produk": 5,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 51,
@@ -405,7 +405,7 @@
   "jam": "17:30",
   "produk": 17,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 52,
@@ -413,7 +413,7 @@
   "jam": "08:30",
   "produk": 7,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 53,
@@ -421,7 +421,7 @@
   "jam": "12:30",
   "produk": 15,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 54,
@@ -429,7 +429,7 @@
   "jam": "17:30",
   "produk": 23,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 55,
@@ -437,7 +437,7 @@
   "jam": "08:30",
   "produk": 18,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 56,
@@ -445,7 +445,7 @@
   "jam": "12:30",
   "produk": 28,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 57,
@@ -453,7 +453,7 @@
   "jam": "17:30",
   "produk": 10,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 58,
@@ -461,7 +461,7 @@
   "jam": "08:30",
   "produk": 25,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 59,
@@ -469,7 +469,7 @@
   "jam": "12:30",
   "produk": 14,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 60,
@@ -477,7 +477,7 @@
   "jam": "17:30",
   "produk": 21,
   "pusingan": 2,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 61,
@@ -485,7 +485,7 @@
   "jam": "08:30",
   "produk": 3,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 62,
@@ -493,7 +493,7 @@
   "jam": "12:30",
   "produk": 30,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 63,
@@ -501,7 +501,7 @@
   "jam": "17:30",
   "produk": 8,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 64,
@@ -509,7 +509,7 @@
   "jam": "08:30",
   "produk": 2,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 65,
@@ -517,7 +517,7 @@
   "jam": "12:30",
   "produk": 4,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 66,
@@ -525,7 +525,7 @@
   "jam": "17:30",
   "produk": 11,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 67,
@@ -533,7 +533,7 @@
   "jam": "08:30",
   "produk": 29,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 68,
@@ -541,7 +541,7 @@
   "jam": "12:30",
   "produk": 27,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 69,
@@ -549,7 +549,7 @@
   "jam": "17:30",
   "produk": 20,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 70,
@@ -557,7 +557,7 @@
   "jam": "08:30",
   "produk": 12,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 71,
@@ -565,7 +565,7 @@
   "jam": "12:30",
   "produk": 22,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 72,
@@ -573,7 +573,7 @@
   "jam": "17:30",
   "produk": 6,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 73,
@@ -581,7 +581,7 @@
   "jam": "08:30",
   "produk": 24,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 74,
@@ -589,7 +589,7 @@
   "jam": "12:30",
   "produk": 9,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 75,
@@ -597,7 +597,7 @@
   "jam": "17:30",
   "produk": 16,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 76,
@@ -605,7 +605,7 @@
   "jam": "08:30",
   "produk": 1,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 77,
@@ -613,7 +613,7 @@
   "jam": "12:30",
   "produk": 13,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 78,
@@ -621,7 +621,7 @@
   "jam": "17:30",
   "produk": 26,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 79,
@@ -629,7 +629,7 @@
   "jam": "08:30",
   "produk": 17,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 80,
@@ -637,7 +637,7 @@
   "jam": "12:30",
   "produk": 19,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 81,
@@ -645,7 +645,7 @@
   "jam": "17:30",
   "produk": 5,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 82,
@@ -653,7 +653,7 @@
   "jam": "08:30",
   "produk": 23,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 83,
@@ -661,7 +661,7 @@
   "jam": "12:30",
   "produk": 7,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 84,
@@ -669,7 +669,7 @@
   "jam": "17:30",
   "produk": 15,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 85,
@@ -677,7 +677,7 @@
   "jam": "08:30",
   "produk": 10,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 86,
@@ -685,7 +685,7 @@
   "jam": "12:30",
   "produk": 18,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 87,
@@ -693,7 +693,7 @@
   "jam": "17:30",
   "produk": 28,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 88,
@@ -701,7 +701,7 @@
   "jam": "08:30",
   "produk": 21,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 89,
@@ -709,7 +709,7 @@
   "jam": "12:30",
   "produk": 25,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  },
  {
   "slot": 90,
@@ -717,6 +717,6 @@
   "jam": "17:30",
   "produk": 14,
   "pusingan": 3,
-  "status": "belum"
+  "status": "dijadualkan"
  }
 ]
