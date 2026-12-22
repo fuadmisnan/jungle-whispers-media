@@ -73,9 +73,9 @@
   "sasaran_produk": 30,
   "tempoh_hari": 30,
   "bebenang_sehari": 3,
-  "berlink_sehari": 2,
-  "slot_link": 60,
-  "giliran": "Setiap produk 2 kali, jarak lebih kurang 15 hari; cerita dan baris pertama caption lain pada kali kedua",
+  "berlink_sehari": 3,
+  "slot_link": 90,
+  "giliran": "SETIAP bebenang ada link. Setiap produk 3 kali, jarak lebih kurang 10 hari; cerita lain dan baris pertama caption lain setiap kali",
   "mula": "Hanya selepas 30 produk cukup dan pengguna kata mula"
  }
 }
