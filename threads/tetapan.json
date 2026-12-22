@@ -27,7 +27,8 @@
   "Baris terakhir kepala mesti ada tarikan ke sambungan, dengan 👇",
   "Topik #RumahTangga atau #SuamiIsteri di hujung kepala",
   "Soalan akhir mudah dijawab, gaya 'Team A atau team B?'",
-  "Caption barang ikut pengguna; pendekkan sendiri kalau lebih had"
+  "Caption barang ikut pengguna; pendekkan sendiri kalau lebih had",
+  "Caption barang: satu baris kosong antara hook dan penerangan, dan satu lagi sebelum link"
  ],
  "mula_jana_atau_jadual": "Hanya selepas pengguna siap senaraikan produk dan beri arahan mula",
  "panduan_hook": {
