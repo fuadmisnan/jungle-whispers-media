@@ -68,5 +68,14 @@
    "jawapan": "Suami berhutang, rumah dicagar; adik ipar tumpang untuk jaga kakak ipar dan anak-anak",
    "status": "menunggu maklum balas pengguna"
   }
+ },
+ "pelan": {
+  "sasaran_produk": 30,
+  "tempoh_hari": 30,
+  "bebenang_sehari": 3,
+  "berlink_sehari": 2,
+  "slot_link": 60,
+  "giliran": "Setiap produk 2 kali, jarak lebih kurang 15 hari; cerita dan baris pertama caption lain pada kali kedua",
+  "mula": "Hanya selepas 30 produk cukup dan pengguna kata mula"
  }
 }
